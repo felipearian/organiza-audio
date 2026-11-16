@@ -1,0 +1,8 @@
+{
+  "name": "organiza-audio",
+  "version": "1.0.0",
+  "description": "Quando você manda um áudio longo transcrito, pergunta se deve organizar antes: tira até 3 dúvidas reais e coloca na caixa de mensagem um briefing em 4 partes (o que fazer, para quê, regras, pronto quando) para você conferir e mandar.",
+  "author": { "name": "Playbook Lab", "url": "https://playbooklab.com.br" },
+  "license": "MIT",
+  "keywords": ["mod", "claude-code", "audio", "prompt", "briefing", "portugues", "pt-br"]
+}

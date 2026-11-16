@@ -1,0 +1,8 @@
+{
+  "name": "organiza-audio",
+  "description": "Mod em português da Playbook Lab para o Claude Code.",
+  "owner": { "name": "Playbook Lab", "url": "https://playbooklab.com.br" },
+  "plugins": [
+    { "name": "organiza-audio", "source": "./", "description": "Áudio longo vira briefing em 4 partes, com até 3 perguntas antes." }
+  ]
+}
