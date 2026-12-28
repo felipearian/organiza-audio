@@ -10,6 +10,12 @@ Quando você manda um áudio longo transcrito, com mais de 150 palavras, o mod p
 
 Se escolher **Mandar assim**, vai o texto original. Mensagens curtas, comandos com `/` e briefings já organizados passam direto.
 
+## Veja funcionando
+
+Ilustração do fluxo com um áudio de exemplo (empresa fictícia): o mod oferece organizar, faz duas dúvidas de um clique (a data contraditória das fotos e um dado que faltava) e devolve o briefing em 4 partes na caixa de mensagem. Os textos dos botões e avisos são os mesmos do mod.
+
+![Fluxo do Organiza Áudio: oferta, dúvidas e briefing](docs/images/gifs/fluxo.gif)
+
 ## Instalar
 
 No Claude Code, mande no chat:
